@@ -1,0 +1,373 @@
+.ticket-detail-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.ticket-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.btn-back {
+  padding: 10px 20px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.btn-back:hover {
+  background: #5a6268;
+}
+
+.ticket-detail-header h1 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+/* Info Card */
+.ticket-info-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.ticket-info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ticket-info-header h2 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 24px;
+  flex: 1;
+}
+
+.ticket-badges {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ticket-description {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.ticket-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #dee2e6;
+}
+
+.meta-item {
+  color: #555;
+}
+
+.meta-item strong {
+  color: #2c3e50;
+  margin-left: 5px;
+}
+
+/* Update Card */
+.ticket-update-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.ticket-update-card h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.update-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  align-items: end;
+}
+
+.update-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.update-form label {
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.update-form select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+}
+
+.update-form select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* Comments Section */
+.comments-section {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.comments-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.comments-list {
+  margin-bottom: 30px;
+}
+
+.no-comments {
+  text-align: center;
+  color: #999;
+  padding: 30px;
+  font-style: italic;
+}
+
+.comment-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-right: 4px solid #667eea;
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.comment-header strong {
+  color: #2c3e50;
+}
+
+.role-badge {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.role-customer {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.role-agent {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.role-admin {
+  background: #fce4ec;
+  color: #c2185b;
+}
+
+.comment-date {
+  margin-right: auto;
+  color: #999;
+  font-size: 13px;
+}
+
+.comment-content {
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+/* Add Comment */
+.add-comment-section {
+  border-top: 2px solid #f0f0f0;
+  padding-top: 20px;
+}
+
+.add-comment-section h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.add-comment-section textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.add-comment-section textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* Buttons */
+.btn-primary {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  padding: 12px 24px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+}
+
+/* Messages */
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #c3e6cb;
+}
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #f5c6cb;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #667eea;
+}
+
+/* Badges */
+.badge {
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.badge-status {
+  text-transform: capitalize;
+}
+
+.badge-open {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.badge-in_progress,
+.badge-in-progress {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.badge-closed {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.badge-priority {
+  text-transform: capitalize;
+}
+
+.badge-low {
+  background: #f5f5f5;
+  color: #616161;
+}
+
+.badge-medium {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.badge-high {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ticket-info-header {
+    flex-direction: column;
+  }
+
+  .update-form {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .comment-header {
+    font-size: 14px;
+  }
+}
